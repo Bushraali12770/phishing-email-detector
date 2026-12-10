@@ -1,0 +1,8 @@
+From: "DHL Express" <noreply@dhl-delivery-update.top>
+Subject: Final notice: confirm your delivery
+Date: Tue, 08 Dec 2026 14:30:00 +0400
+
+Your package could not be delivered. Confirm your address immediately to avoid return of the parcel.
+
+http://185.220.101.5/track
+http://bit.ly/3xYzAb

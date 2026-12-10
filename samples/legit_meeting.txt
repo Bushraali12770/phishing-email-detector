@@ -1,0 +1,11 @@
+From: Sara Ahmed <sara.ahmed@company.com>
+To: team@company.com
+Subject: Meeting notes from Tuesday
+Date: Wed, 09 Dec 2026 10:00:00 +0400
+
+Hi team,
+
+Attached are the notes from our meeting. The shared copy is also on https://company.com/wiki/notes. Please send me any comments by Thursday.
+
+Thanks,
+Sara
