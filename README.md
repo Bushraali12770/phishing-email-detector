@@ -2,8 +2,12 @@
 
 A phishing analysis tool that inspects an email the way a SOC analyst does: sender headers, links and wording, combined with a machine-learning classifier into a 0 to 100 risk score, plus defanged IOCs ready for a ticket or blocklist.
 
-![Phishing example](screenshots/analysis-phishing.png)
-![Legitimate example](screenshots/analysis-legit.png)
+### Example 1: Phishing email (DHL parcel scam)
+![Phishing email: input and risk score](screenshots/phishing_1.png)
+![Phishing email: findings and IOCs](screenshots/phishing_2.png)
+
+### Example 2: Legitimate email
+![Legitimate email: low risk score](screenshots/phishing_3.png)
 
 ## Features
 - Header analysis: Reply-To mismatch, brand impersonation in the sender name
